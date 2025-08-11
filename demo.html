@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Highlighter Pro - Demo Page</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #374151;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .demo-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            background: #f9fafb;
+        }
+        
+        .demo-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        
+        .highlightable {
+            background: #fff3cd;
+            padding: 10px;
+            border-radius: 6px;
+            margin: 10px 0;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .instructions {
+            background: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .instructions h3 {
+            color: #0c5460;
+            margin-top: 0;
+        }
+        
+        .instructions ol {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 8px;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        .feature-list li:before {
+            content: "✨ ";
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Text Highlighter Pro - Demo Page</h1>
+        
+        <div class="instructions">
+            <h3>How to Test the Extension:</h3>
+            <ol>
+                <li>Make sure the Text Highlighter Pro extension is installed and enabled</li>
+                <li>Select any text on this page (try the highlighted sections below)</li>
+                <li>A "Save Highlight" button should appear near your selection</li>
+                <li>Click the button to save the highlight</li>
+                <li>Click the extension icon in your browser toolbar to view saved highlights</li>
+            </ol>
+        </div>
+        
+        <div class="demo-section">
+            <h2>📝 Sample Text to Highlight</h2>
+            <p>This is a paragraph with some interesting content that you can highlight. Try selecting different parts of this text to see how the extension works.</p>
+            
+            <div class="highlightable">
+                <strong>This is a highlighted section</strong> that contains important information about the Text Highlighter Pro extension. You can select this text and save it for later reference.
+            </div>
+            
+            <p>Here's another paragraph with more content to test the highlighting functionality. The extension should work seamlessly across different types of content and text selections.</p>
+        </div>
+        
+        <div class="demo-section">
+            <h2>🚀 Key Features</h2>
+            <ul class="feature-list">
+                <li><strong>Smart Text Selection:</strong> Select any text on any webpage and save it instantly</li>
+                <li><strong>Beautiful UI:</strong> Modern, responsive design with smooth animations</li>
+                <li><strong>Advanced Search:</strong> Find your highlights quickly with real-time search</li>
+                <li><strong>Tagging System:</strong> Organize highlights with custom tags</li>
+                <li><strong>Export Functionality:</strong> Export all highlights as formatted text files</li>
+                <li><strong>Cross-Platform:</strong> Works on all websites and devices</li>
+            </ul>
+        </div>
+        
+        <div class="demo-section">
+            <h2>💡 Tips for Best Experience</h2>
+            <div class="highlightable">
+                <strong>Pro Tip:</strong> Use tags to organize your highlights. For example, tag research articles with "research", quotes with "quotes", and important notes with "important".
+            </div>
+            
+            <p>You can also use the search functionality to quickly find specific highlights. The search works across the highlighted text, page titles, and tags.</p>
+            
+            <div class="highlightable">
+                <strong>Keyboard Shortcut:</strong> While the extension doesn't have built-in keyboard shortcuts, you can use browser shortcuts like Ctrl+F to search within the popup interface.
+            </div>
+        </div>
+        
+        <div class="demo-section">
+            <h2>🔧 Technical Details</h2>
+            <p>This extension is built with modern web technologies including React 18, TypeScript, and Chrome Extension APIs. It uses Chrome's local storage for data persistence and provides a seamless user experience across all websites.</p>
+            
+            <div class="highlightable">
+                <strong>Storage:</strong> All highlights are stored locally in your browser using Chrome's storage API. This ensures your data remains private and secure.
+            </div>
+            
+            <p>The extension is designed to be lightweight and fast, with minimal impact on page performance. The content script only activates when you select text, and the popup interface loads quickly when needed.</p>
+        </div>
+        
+        <div class="demo-section">
+            <h2>🎨 Customization</h2>
+            <p>The extension features a beautiful, modern design with gradient backgrounds and smooth animations. The interface is fully responsive and works well on different screen sizes.</p>
+            
+            <div class="highlightable">
+                <strong>Design Philosophy:</strong> Clean, intuitive, and accessible. The extension follows modern UI/UX principles to provide the best possible user experience.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
